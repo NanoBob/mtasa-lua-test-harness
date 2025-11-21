@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MtaServer.Tests/MtaServer.Tests.csproj" />
+  <Project Path="MtaServer.TestTools/MtaServer.TestTools.csproj" />
+</Solution>
