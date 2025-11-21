@@ -1,0 +1,4 @@
+<meta>
+    <script src="lib.lua" type="server"/>
+    <script src="tests.lua" type="server"/>
+</meta>
